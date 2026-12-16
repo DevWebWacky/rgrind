@@ -2,12 +2,8 @@
 % Please edit documentation in R/grading-utils.R
 \name{rg_check_equal}
 \alias{rg_check_equal}
-\title{Compare actual vs expected output for grading, ignoring superficial
-differences (class, row order, attributes) while enforcing real ones
-(column names, values).}
+\title{Compare actual vs expected output for grading}
 \usage{
-rg_check_equal(actual, expected, ignore_row_order = TRUE, tolerance = NULL)
-
 rg_check_equal(actual, expected, ignore_row_order = TRUE, tolerance = NULL)
 }
 \arguments{
@@ -15,21 +11,19 @@ rg_check_equal(actual, expected, ignore_row_order = TRUE, tolerance = NULL)
 
 \item{expected}{The correct/reference output.}
 
-\item{ignore_row_order}{Logical. If TRUE (default), rows can be in
-any order. Set FALSE for problems where order is part of the answer.}
+\item{ignore_row_order}{Logical. If TRUE (default), data frame rows
+can be in any order.}
 
 \item{tolerance}{Numeric or NULL. If provided, numeric comparisons
-allow differences up to this tolerance instead of requiring exact
-equality. Useful for challenges involving randomness (e.g. bootstrap).
-Ignored for data frame column-name checks.}
+allow differences up to this (relative) tolerance.}
 }
 \value{
-TRUE if equal under our grading rules, otherwise a character
-string explaining what didn't match (so it can be shown in feedback).
+TRUE if equal under the grading rules, otherwise a character
+string explaining what did not match.
 }
 \description{
-Compare actual vs expected output for grading, ignoring superficial
-differences (class, row order, attributes) while enforcing real ones
-(column names, values).
+Ignores superficial differences (class, row order, other attributes)
+while enforcing real ones: data frame column names, vector names
+when the expected value is named, matrix shape, and values.
 }
 \keyword{internal}

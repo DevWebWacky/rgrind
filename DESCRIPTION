@@ -1,7 +1,7 @@
 Package: rgrind
 Type: Package
 Title: Gamified Algorithmic and Data Wrangling Challenges for R
-Version: 0.1.0
+Version: 0.2.0
 Authors@R: c(
     person(
       "Uwakmfon", "Paul",
@@ -9,11 +9,14 @@ Authors@R: c(
       role = c("aut", "cre")
     )
   )
-Description: An in-console, gamified learning and practice engine for R.
-    Solve algorithmic and data-wrangling challenges directly in the R
-    console, get instant styled feedback with worked explanations, and
-    track your progress locally with a solving streak, attempt history,
-    and an activity heatmap.
+Description: A hands-on, gamified coding practice environment built for
+    R. Solve problem-based challenges in the R console, covering base R,
+    vectorisation, tidyverse data manipulation, string manipulation and
+    statistical algorithms. Each submission is graded against real test
+    cases, with instant styled feedback, hints and worked explanations.
+    Progress is tracked locally with an attempt history, a daily solving
+    streak and an activity heatmap. No account or external service is
+    required.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
@@ -26,5 +29,6 @@ Suggests:
     testthat (>= 3.0.0),
     tibble
 Config/testthat/edition: 3
-URL: https://devwebwacky.github.io/rgrind/
+URL: https://devwebwacky.github.io/rgrind/, https://github.com/DevWebWacky/rgrind
+BugReports: https://github.com/DevWebWacky/rgrind/issues
 VignetteBuilder: knitr

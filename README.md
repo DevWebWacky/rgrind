@@ -11,19 +11,30 @@ downloads](https://cranlogs.r-pkg.org/badges/grand-total/rgrind)](https://CRAN.R
 MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 <!-- badges: end -->
 
-`rgrind` brings gamified, LeetCode-style algorithmic and data wrangling
-challenges directly into your R console. Solve puzzles against real test
-cases, get instant styled feedback with explanations, and build a daily
-solving streak, all running locally, with zero setup and zero cost.
+`rgrind` is a hands-on, gamified coding practice environment built
+specifically for R. Solve LeetCode-style challenges against real test
+cases, get instant styled feedback with worked explanations, and build a
+daily solving streak, all inside your R console. Everything runs
+locally: no account, no subscription and no external service.
+
+- **Practise inside R:** write your own function and test it with
+  `run_challenge()`
+- **Learn from feedback:** instant styled results, hints on failure and
+  worked explanations on success
+- **Stay motivated:** attempt history, a daily solving streak and a
+  28-day activity heatmap
+- **Keep it local:** no account, subscription or external service, and
+  free and open source
 
 ## Why rgrind?
 
-Popular coding practice platforms (LeetCode, HackerRank, Codewars)
-barely support R. Existing R learning tools (like DataCamp) rely on
-passive video courses in a browser. `rgrind` is different: it is an
-active, in-console practice tool built specifically for R’s own idioms:
-vectorisation, the tidyverse, and statistical computing, with nothing to
-install beyond the package itself.
+Most coding-practice platforms are built around general-purpose
+languages and offer limited support for R. rgrind is different: it is
+independent, problem-based practice directly in your R session, with
+challenges built around R’s own idioms (vectorisation, tidyverse data
+manipulation, string manipulation and statistical computing). Progress
+tracking, attempt history and an activity heatmap give you a reason to
+keep coming back.
 
 ## Installation
 
@@ -70,15 +81,16 @@ run_challenge("sum_evens", my_solution)
 ``` r
 list_challenges()
 #>  [1] "avg_above"            "bootstrap_ci"         "count_missing"       
-#>  [4] "count_na"             "first_duplicate"      "max_consecutive_ones"
-#>  [7] "pivot_long_scores"    "remove_outliers"      "rolling_sum"         
-#> [10] "sum_evens"
+#>  [4] "count_na"             "customer_totals"      "extract_domains"     
+#>  [7] "first_duplicate"      "max_consecutive_ones" "ols_coefficients"    
+#> [10] "pivot_long_scores"    "remove_outliers"      "rolling_sum"         
+#> [13] "standardise_columns"  "standardise_names"    "sum_evens"
 ```
 
-`rgrind` currently ships with 10 challenges across four categories: Base
-R Optimisation, Tidyverse Wrangling, Vectorisation Efficiency, and
-Statistical Algorithms, ranging from Easy warm-ups to Medium/Hard
-puzzles.
+`rgrind` currently ships with 15 challenges across five categories: Base
+R Optimisation, Tidyverse Wrangling, Vectorisation Efficiency,
+Statistical Algorithms and String Manipulation, ranging from Easy
+warm-ups to Medium/Hard puzzles.
 
 ## Track your progress
 
@@ -89,7 +101,7 @@ anywhere. Check your stats and keep your streak alive:
 rg_stats()
 #> 
 #> ── Your rgrind Stats ───────────────────────────────────────────────────────────
-#> ℹ Challenges solved: 1/10
+#> ℹ Challenges solved: 1/15
 #> ℹ Total attempts: 1
 #> ℹ 🔥 Current streak: 1 day
 #> ℹ 🏆 Longest streak: 1 day

@@ -1,0 +1,8 @@
+bibentry(
+  "Manual",
+  title = "rgrind: Gamified Algorithmic and Data Wrangling Challenges for R",
+  author = person("Uwakmfon", "Paul"),
+  year = "2026",
+  note = paste("R package version", meta$Version),
+  url = "https://CRAN.R-project.org/package=rgrind"
+)
