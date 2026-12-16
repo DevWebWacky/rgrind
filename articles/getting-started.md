@@ -26,9 +26,10 @@ library(rgrind)
 
 list_challenges()
 #>  [1] "avg_above"            "bootstrap_ci"         "count_missing"       
-#>  [4] "count_na"             "first_duplicate"      "max_consecutive_ones"
-#>  [7] "pivot_long_scores"    "remove_outliers"      "rolling_sum"         
-#> [10] "sum_evens"
+#>  [4] "count_na"             "customer_totals"      "extract_domains"     
+#>  [7] "first_duplicate"      "max_consecutive_ones" "ols_coefficients"    
+#> [10] "pivot_long_scores"    "remove_outliers"      "rolling_sum"         
+#> [13] "standardise_columns"  "standardise_names"    "sum_evens"
 ```
 
 Each of these is a short id you can use to try that specific challenge.

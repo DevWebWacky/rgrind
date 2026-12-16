@@ -54,7 +54,7 @@ it going.
 rg_stats()
 #> 
 #> ── Your rgrind Stats ───────────────────────────────────────────────────────────
-#> ℹ Challenges solved: 1/10
+#> ℹ Challenges solved: 1/15
 #> ℹ Total attempts: 1
 #> ℹ 🔥 Current streak: 1 day
 #> ℹ 🏆 Longest streak: 1 day
@@ -104,7 +104,7 @@ timestamps, you can access it directly:
 
 rg_get_history()
 #>   challenge_id           timestamp passed
-#> 1    sum_evens 2026-10-20 23:30:04   TRUE
+#> 1    sum_evens 2026-12-16 13:17:26   TRUE
 ```
 
 This can be useful if you want to analyse your own progress further (for
