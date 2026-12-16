@@ -11,7 +11,7 @@ Authors@R: c(
   )
 Description: A hands-on, gamified coding practice environment built for
     R. Solve problem-based challenges in the R console, covering base R,
-    vectorisation, tidyverse data manipulation, string manipulation and
+    vectorisation, 'tidyverse' data manipulation, string manipulation and
     statistical algorithms. Each submission is graded against real test
     cases, with instant styled feedback, hints and worked explanations.
     Progress is tracked locally with an attempt history, a daily solving
@@ -19,6 +19,7 @@ Description: A hands-on, gamified coding practice environment built for
     required.
 License: MIT + file LICENSE
 Encoding: UTF-8
+Language: en-GB
 Roxygen: list(markdown = TRUE)
 Imports: 
     cli
